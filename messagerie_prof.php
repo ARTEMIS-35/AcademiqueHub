@@ -120,7 +120,7 @@ $profs = $profs->fetchAll(PDO::FETCH_ASSOC);
           data.forEach(msg => {
             const div = document.createElement('div');
             div.className = 'message ' + (msg.expediteur_type === 'prof' ? 'sent' : 'received');
-            div.innerHTML = msg.message;
+                         div.textContent = msg.message;
             messagesDiv.appendChild(div);
           });
           messagesDiv.scrollTop = messagesDiv.scrollHeight;
