@@ -123,7 +123,7 @@ if ($is_parent) {
           data.forEach(msg => {
             const div = document.createElement("div");
             div.className = "message " + (msg.expediteur === "<?= $type_utilisateur ?>" ? "sent" : "received");
-            div.innerHTML = msg.message;
+            div.textContent = msg.message;
             messagesDiv.appendChild(div);
           });
           messagesDiv.scrollTop = messagesDiv.scrollHeight;
